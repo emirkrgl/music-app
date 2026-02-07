@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>922</width>
+    <height>839</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="windowTitle">
+   <string>Tasarım İskeleti (UI Hali)</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QMainWindow, QWidget#centralWidget {
+    background-color: #1e2127; /* Koyu antrasit arka plan */
+    color: #FFFFFF; /* Varsayılan yazı rengi */
+}</string>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout_2">
+    <item>
+     <layout class="QVBoxLayout" name="verticalLayout_2">
+      <item>
+       <widget class="QPushButton" name="anaSayfaButonu">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+background-color: rgb(82, 155, 255);
+  
+color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;</string>
+        </property>
+        <property name="text">
+         <string>Ana Sayfa</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="playlistsButonu">
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+background-color: rgb(82, 155, 255);
+  
+color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;</string>
+        </property>
+        <property name="text">
+         <string>Playlists</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="aramaButonu">
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+background-color: rgb(82, 155, 255);
+  
+color: rgb(255, 255, 255);
+
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;</string>
+        </property>
+        <property name="text">
+         <string>Arama</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="verticalSpacer">
+        <property name="orientation">
+         <enum>Qt::Vertical</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>40</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QFrame" name="sag_ana_frame">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_3">
+       <item>
+        <widget class="QFrame" name="frame">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_4">
+          <item>
+           <widget class="QStackedWidget" name="st_et">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgb(30, 33, 39);</string>
+            </property>
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <widget class="QWidget" name="page_1">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_5">
+              <item>
+               <widget class="QPushButton" name="deleteButton">
+                <property name="maximumSize">
+                 <size>
+                  <width>150</width>
+                  <height>150</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">
+background-color: rgb(82, 155, 255);
+  
+color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;</string>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+                <property name="icon">
+                 <iconset>
+                  <normaloff>icons/delete_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/delete_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</iconset>
+                </property>
+                <property name="iconSize">
+                 <size>
+                  <width>16</width>
+                  <height>16</height>
+                 </size>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="dosya_ekle">
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
+                </property>
+                <property name="minimumSize">
+                 <size>
+                  <width>34</width>
+                  <height>34</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>150</width>
+                  <height>150</height>
+                 </size>
+                </property>
+                <property name="cursor">
+                 <cursorShape>PointingHandCursor</cursorShape>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">
+background-color: rgb(82, 155, 255);
+  
+color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;</string>
+                </property>
+                <property name="text">
+                 <string>dosya ekle</string>
+                </property>
+                <property name="iconSize">
+                 <size>
+                  <width>16</width>
+                  <height>16</height>
+                 </size>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QListWidget" name="loaded_songs_listWidget">
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
+                </property>
+                <property name="minimumSize">
+                 <size>
+                  <width>0</width>
+                  <height>80</height>
+                 </size>
+                </property>
+                <property name="verticalScrollBarPolicy">
+                 <enum>Qt::ScrollBarAsNeeded</enum>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+            <widget class="QWidget" name="page_2">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_6">
+              <item>
+               <layout class="QVBoxLayout" name="verticalLayout">
+                <item>
+                 <widget class="QLabel" name="label">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">color: #8A8A8A;</string>
+                  </property>
+                  <property name="text">
+                   <string>Çalma Listelerin</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="playlist_sil">
+                  <property name="maximumSize">
+                   <size>
+                    <width>150</width>
+                    <height>150</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">
+background-color: rgb(82, 155, 255);
+  
+color: rgb(255, 255, 255);
+
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;</string>
+                  </property>
+                  <property name="text">
+                   <string>Playlist sil</string>
+                  </property>
+                  <property name="iconSize">
+                   <size>
+                    <width>16</width>
+                    <height>16</height>
+                   </size>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="playlistEkleButton">
+                  <property name="maximumSize">
+                   <size>
+                    <width>150</width>
+                    <height>150</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">
+
+background-color: rgb(82, 155, 255);
+  
+color: rgb(255, 255, 255);
+
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;</string>
+                  </property>
+                  <property name="text">
+                   <string>Playlist ekle</string>
+                  </property>
+                  <property name="iconSize">
+                   <size>
+                    <width>16</width>
+                    <height>16</height>
+                   </size>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QListWidget" name="listWidget_2">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+            <widget class="QWidget" name="page_3">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_7">
+              <item>
+               <widget class="QLineEdit" name="lineEdit">
+                <property name="enabled">
+                 <bool>true</bool>
+                </property>
+                <property name="minimumSize">
+                 <size>
+                  <width>34</width>
+                  <height>34</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>1000</width>
+                  <height>1000</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">
+background-color: rgb(255, 255, 255);
+  
+color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;</string>
+                </property>
+                <property name="text">
+                 <string>şarkı,albüm veya sanatçı arayın</string>
+                </property>
+                <property name="maxLength">
+                 <number>32767</number>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QListWidget" name="listWidget">
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(62, 68, 81);</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frame_2">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <widget class="QWidget" name="wi_et_2" native="true">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>80</height>
+             </size>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QWidget#wi_et QPushButton {
+    background-color: #282c34;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;
+}
+QWidget#wi_et QPushButton:hover {
+    background-color: #3e4451;
+}</string>
+            </property>
+            <layout class="QHBoxLayout" name="oynatici_bari_layout_2">
+             <item>
+              <widget class="QPushButton" name="sesButonu">
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: #3498db;    /* Senin Mavi Rengin */
+    color: white;                 /* İkon/Yazı rengi */
+    border-radius: 10px;          /* Kenarları yumuşat */
+    border: none;
+    padding: 5px;
+}
+
+/* Üzerine gelince parlasın */
+QPushButton:hover {
+    background-color: #5dade2;    /* Daha açık mavi */
+}
+
+/* Tıklayınca koyulaşsın */
+QPushButton:pressed {
+    background-color: #2980b9;    /* Daha koyu mavi */
+    padding-top: 7px;             /* Hafifçe içe göçme efekti */
+    padding-left: 7px;
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="icon">
+                <iconset>
+                 <normaloff>icons/volume_up_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/volume_up_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</iconset>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSlider" name="volumeSlider">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QSlider::groove:horizontal {
+    height: 4px;
+    background: #3e4451;
+    border-radius: 2px;
+}
+QSlider::sub-page:horizontal {
+    background: #528bff;
+    border-radius: 2px;
+}
+QSlider::handle:horizontal {
+    background: #528bff;
+    border: none;
+    width: 12px;
+    height: 12px;
+    margin: -4px 0; 
+    border-radius: 6px;
+}</string>
+               </property>
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="shuffleButon">
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: #3498db;    /* Senin Mavi Rengin */
+    color: white;                 /* İkon/Yazı rengi */
+    border-radius: 10px;          /* Kenarları yumuşat */
+    border: none;
+    padding: 5px;
+}
+
+/* Üzerine gelince parlasın */
+QPushButton:hover {
+    background-color: #5dade2;    /* Daha açık mavi */
+}
+
+/* Tıklayınca koyulaşsın */
+QPushButton:pressed {
+    background-color: #2980b9;    /* Daha koyu mavi */
+    padding-top: 7px;             /* Hafifçe içe göçme efekti */
+    padding-left: 7px;
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="icon">
+                <iconset>
+                 <normaloff>icons/shuffle_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/shuffle_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</iconset>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="geriButonu">
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: #3498db;    /* Senin Mavi Rengin */
+    color: white;                 /* İkon/Yazı rengi */
+    border-radius: 10px;          /* Kenarları yumuşat */
+    border: none;
+    padding: 5px;
+}
+
+/* Üzerine gelince parlasın */
+QPushButton:hover {
+    background-color: #5dade2;    /* Daha açık mavi */
+}
+
+/* Tıklayınca koyulaşsın */
+QPushButton:pressed {
+    background-color: #2980b9;    /* Daha koyu mavi */
+    padding-top: 7px;             /* Hafifçe içe göçme efekti */
+    padding-left: 7px;
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="icon">
+                <iconset>
+                 <normaloff>icons/skip_previous_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/skip_previous_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</iconset>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="oynatButonu">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: #3498db;    /* Senin Mavi Rengin */
+    color: white;                 /* İkon/Yazı rengi */
+    border-radius: 10px;          /* Kenarları yumuşat */
+    border: none;
+    padding: 5px;
+}
+
+/* Üzerine gelince parlasın */
+QPushButton:hover {
+    background-color: #5dade2;    /* Daha açık mavi */
+}
+
+/* Tıklayınca koyulaşsın */
+QPushButton:pressed {
+    background-color: #2980b9;    /* Daha koyu mavi */
+    padding-top: 7px;             /* Hafifçe içe göçme efekti */
+    padding-left: 7px;
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="icon">
+                <iconset>
+                 <normaloff>icons/play_arrow_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 (1).png</normaloff>icons/play_arrow_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 (1).png</iconset>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="durdurButonu">
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: #3498db;    /* Senin Mavi Rengin */
+    color: white;                 /* İkon/Yazı rengi */
+    border-radius: 10px;          /* Kenarları yumuşat */
+    border: none;
+    padding: 5px;
+}
+
+/* Üzerine gelince parlasın */
+QPushButton:hover {
+    background-color: #5dade2;    /* Daha açık mavi */
+}
+
+/* Tıklayınca koyulaşsın */
+QPushButton:pressed {
+    background-color: #2980b9;    /* Daha koyu mavi */
+    padding-top: 7px;             /* Hafifçe içe göçme efekti */
+    padding-left: 7px;
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="icon">
+                <iconset>
+                 <normaloff>icons/pause_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 (1).png</normaloff>icons/pause_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24 (1).png</iconset>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="ileriButonu">
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: #3498db;    /* Senin Mavi Rengin */
+    color: white;                 /* İkon/Yazı rengi */
+    border-radius: 10px;          /* Kenarları yumuşat */
+    border: none;
+    padding: 5px;
+}
+
+/* Üzerine gelince parlasın */
+QPushButton:hover {
+    background-color: #5dade2;    /* Daha açık mavi */
+}
+
+/* Tıklayınca koyulaşsın */
+QPushButton:pressed {
+    background-color: #2980b9;    /* Daha koyu mavi */
+    padding-top: 7px;             /* Hafifçe içe göçme efekti */
+    padding-left: 7px;
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="icon">
+                <iconset>
+                 <normaloff>icons/skip_next_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</normaloff>icons/skip_next_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png</iconset>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSlider" name="sarkiSlider">
+               <property name="styleSheet">
+                <string notr="true">QSlider::groove:horizontal {
+    height: 4px;
+    background: #3e4451;
+    border-radius: 2px;
+}
+QSlider::sub-page:horizontal {
+    background: #528bff;
+    border-radius: 2px;
+}
+QSlider::handle:horizontal {
+    background: #528bff;
+    border: none;
+    width: 12px;
+    height: 12px;
+    margin: -4px 0; 
+    border-radius: 6px;
+}</string>
+               </property>
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="sarkiZamani">
+               <property name="styleSheet">
+                <string notr="true">color: rgb(255, 255, 255);</string>
+               </property>
+               <property name="text">
+                <string>0:00 / 0:00</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,72 @@
+/* style.qss */
+
+/* --- GENEL AYARLAR --- */
+QMainWindow, QWidget#centralWidget {
+    background-color: #1e2127; /* Koyu antrasit arka plan */
+    color: #FFFFFF; /* Varsayılan yazı rengi */
+}
+
+/* --- SOL MENÜ BUTONLARI (ve_ut) --- */
+QWidget[objectName="ve_ut"] QPushButton {
+    color: #FFFFFF; /* Beyaz yazı */
+    background-color: transparent; /* Arka plan yok */
+    border: none;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+QWidget[objectName="ve_ut"] QPushButton:hover {
+    background-color: #3e4451; /* Üzerine gelince koyu mavi */
+}
+
+/* --- OYNATICI BAR KUTUSU (wi_et) --- */
+QWidget#wi_et {
+    background-color: #16181b; /* Ana arka plandan daha koyu */
+    border-top: 1px solid #3e4451; /* Hafif çizgi */
+}
+
+/* --- OYNATICI KONTROL BUTONLARI --- */
+QWidget#wi_et QPushButton {
+    background-color: #282c34;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+    min-width: 24px;
+    min-height: 24px;
+}
+QWidget#wi_et QPushButton:hover {
+    background-color: #3e4451;
+}
+
+/* --- SLIDER STİLİ --- */
+QSlider::groove:horizontal {
+    height: 4px;
+    background: #3e4451; /* Boş kısım */
+    border-radius: 2px;
+}
+QSlider::sub-page:horizontal {
+    background: #528bff; /* Dolu kısım (Spotify mavisi) */
+    border-radius: 2px;
+}
+QSlider::handle:horizontal {
+    background: #FFFFFF; /* Top */
+    border: none;
+    width: 12px;
+    height: 12px;
+    margin: -4px 0; 
+    border-radius: 6px;
+}
+
+/* --- YAZILAR --- */
+QLabel {
+    color: #8A8A8A; 
+}
+QListWidget {
+    background-color: #1e2127;
+    border: 1px solid #3e4451;
+    color: white;
+}
+QListWidget::item:selected {
+    background-color: #528bff;
+}
